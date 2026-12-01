@@ -165,7 +165,7 @@ uv run hacker-agent memory path
 
 - **Microsoft VS Code / OpenAI Codex**: Open the repository with `code .` and use
   the official Codex extension or `codex` in the integrated terminal. The preferred
-  model is GPT-6.1 Sol (`gpt-6.1-sol`). Repository guidance is in
+  model is GPT-6.2 Sol (`gpt-6.2-sol`). Repository guidance is in
   [`AGENTS.md`](AGENTS.md), with project settings in [`.codex/config.toml`](.codex/config.toml).
   Use your existing user-level OpenAI provider/login configuration; no Anthropic
   setup or legacy installer is required. Run `uv run hacker-agent …` from the terminal.
@@ -218,7 +218,7 @@ credentials / SSH as you normally would for pushes.
 ## Codex CLI
 
 Codex uses the repository's [`AGENTS.md`](AGENTS.md) guidance. In a trusted project,
-the tracked [`.codex/config.toml`](.codex/config.toml) selects `gpt-6.1-sol`, workspace
+the tracked [`.codex/config.toml`](.codex/config.toml) selects `gpt-6.2-sol`, workspace
 write access, and approval prompts. Provider/login settings stay in your existing
 user configuration. Start `codex` from the repository root; no `install.sh` step is
 needed. See the official [configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference)

@@ -1,6 +1,6 @@
 # Repo-local Codex defaults for this workspace.
 
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
 sandbox_mode = "workspace-write"
 approval_policy = "on-request"
 allow_login_shell = true
