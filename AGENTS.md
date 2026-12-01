@@ -19,8 +19,8 @@
 
 ## Coding workspace
 
-- Use Microsoft VS Code and OpenAI Codex. The preferred model is GPT-6.1 Sol
-  (`gpt-6.1-sol`), configured in `.codex/config.toml`.
+- Use Microsoft VS Code and OpenAI Codex. The preferred model is GPT-6.2 Sol
+  (`gpt-6.2-sol`), configured in `.codex/config.toml`.
 - Use the existing user-level OpenAI provider/login configuration. Do not add
   repository credentials, configure Anthropic, or change global configuration.
 - This file is the repository guidance for Codex. `CLAUDE.md` retains a legacy
