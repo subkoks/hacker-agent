@@ -20,15 +20,15 @@ httpcore==1.0.9
     # via httpx
 httpx==0.29.0
     # via -r requirements.in
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 mdurl==0.1.2
     # via markdown-it-py
-platformdirs==4.14.9
+platformdirs==4.16.0
     # via -r requirements.in
 pydantic==2.14.4
     # via
@@ -46,7 +46,7 @@ rich==15.0.0
     #   typer
 shellingham==1.5.4
     # via typer
-typer==0.29.3
+typer==0.29.5
     # via -r requirements.in
 typing-extensions==4.16.0
     # via
